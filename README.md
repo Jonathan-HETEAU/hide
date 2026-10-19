@@ -74,6 +74,7 @@ In your project, create an hxml configuration for building the plugin. Example:
 -cp src
 -lib hide
 -lib hxnodejs
+-lib domkit
 -lib castle
 --macro hide.Plugin.init()
 -js hide-plugin.js
